@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: #FCFCFA; color: #0F0F0F; overflow-x: hidden; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 15px;
+  }
+
+  .grid-bg {
+    background-size: 24px 24px;
+  }
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(15,15,15,0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15,15,15,0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.hero-orange { font-family: 'Anton', sans-serif; letter-spacing: -0.04em; line-height: 0.9; }
+.outline-text { -webkit-text-stroke: 0.5px white; color: transparent; }
+.glass { background: rgba(255,255,255,0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.tilt-card { transform-style: preserve-3d; transition: transform 0.2s ease, box-shadow 0.2s; }
+
+.reveal { opacity: 0; transform: translateY(35px); transition: all .8s cubic-bezier(.16,1,.3,1); }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+.marquee { animation: marquee 22s linear infinite; }
+@keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.float { animation: float 4s ease-in-out infinite; }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.shimmer { position: relative; overflow: hidden; }
+.shimmer:after {
+  content: ""; position: absolute; top: 0; left: -100%; width: 60%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  transform: skewX(-12deg); animation: shimmer 2.6s infinite;
+}
+@keyframes shimmer { 100% { left: 160%; } }
+.card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.card-hover:hover { transform: translateY(-6px); box-shadow: 0 22px 40px -14px rgba(0,0,0,0.18); }
+.perspective { perspective: 1200px; }
+.preserve { transform-style: preserve-3d; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #FF5E0F; border-radius: 10px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }

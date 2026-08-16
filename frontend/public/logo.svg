@@ -1,0 +1,13 @@
+<svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>ICT SURE logo</title>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E30613" />
+      <stop offset="100%" stop-color="#C10B12" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="#FFD43B" />
+  <rect x="0" y="0" width="128" height="60" rx="24" fill="url(#grad)" />
+  <text x="64" y="46" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="900" fill="#FFFFFF" letter-spacing="-2">ICT</text>
+  <text x="64" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="900" fill="#111111" letter-spacing="-1">SURE</text>
+</svg>
